@@ -38,10 +38,6 @@ mlproject/
 2. **Symbol Recognition**: As the user writes in the air, the path is captured and processed into 28\times28 grayscale images.
 3. **Calculation**: The recognized symbols are parsed into a mathematical expression and solved instantly.
 
-## 👥 Authors
-
-* **Gurjot Kaur** (102317269)
-* **Ramandeep Kaur** (102317222)
 
 ---
 
